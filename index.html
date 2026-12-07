@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Facility Reservation System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    
+<header class="site-header">
+    <div class="header-content">
+
+        <div class="brand-container">
+            <div class="logo-container">
+                <img
+                    src="images/nu.png"
+                    alt="National University logo"
+                    class="nu-logo"
+                >
+            </div>
+
+            <div class="brand-text">
+                <p class="eyebrow">CAMPUS SERVICES</p>
+                <h1>Facility Reservation System</h1>
+                <p class="header-description">
+                    A convenient way to request school facility reservations.
+                </p>
+            </div>
+        </div>
+
+        <div class="gold-divider"></div>
+
+        <p class="header-instruction">
+            Students can submit their facility
+            reservation requests using the form below.
+        </p>
+
+    </div>
+</header>
+
+
+    <main class="page-container">
+
+        <section class="reservation-card" aria-labelledby="formTitle">
+
+            <div class="section-heading">
+                <h2 id="formTitle">Reservation Request</h2>
+                <p>
+                    Please provide the necessary information
+                    for your facility reservation.
+                </p>
+            </div>
+
+            <form id="reservationForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+
+    
+                    <div class="form-group">
+                        <label for="userId">Student ID</label>
+                        <input
+                            type="text"
+                            id="userId"
+                            name="userId"
+                            placeholder="Enter your school ID number"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your school email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="facility">Select Facility</label>
+                        <select id="facility" name="facility" required>
+                            <option value="">Choose a facility</option>
+                            <option value="Computer Laboratory">
+                                Room 402 | Computer Laboratory
+                            </option>
+                            <option value="Classroom">
+                                Room 204 | Classroom
+                            </option>
+                            <option value="Function Hall">
+                                5th Floor | Function Hall
+                            </option>
+                            <option value="Sports Facility">
+                                Court | Sports Facility
+                            </option>
+                            <option value="Function Hall 2">
+                                1st Floor LRC | Function Hall 2
+                            </option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reservationDate">
+                            Reservation Date
+                        </label>
+                        <input
+                            type="date"
+                            id="reservationDate"
+                            name="reservationDate"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="startTime">Start Time</label>
+                        <input
+                            type="time"
+                            id="startTime"
+                            name="startTime"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="endTime">End Time</label>
+                        <input
+                            type="time"
+                            id="endTime"
+                            name="endTime"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="purpose">
+                            Purpose of Reservation
+                        </label>
+                        <textarea
+                            id="purpose"
+                            name="purpose"
+                            rows="4"
+                            placeholder="Reason for the reservation"
+                            required
+                        ></textarea>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Submit Reservation
+                </button>
+
+                <div
+                    id="formMessage"
+                    class="message"
+                    role="status"
+                    aria-live="polite"
+                    aria-atomic="true"
+                ></div>
+
+            </form>
+        </section>
+
+    </main>
+
+    
+<footer class="site-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h3>Facility Reservation System</h3>
+            <p>Campus Facility Request Portal</p>
+        </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+        <p>
+            &copy; 2026 Facility Reservation System<br>
+            Bunayog, Wylle A. | BSIT-251
+        </p>
+    </div>
+
+</footer>
+
+
+</body>
+</html>

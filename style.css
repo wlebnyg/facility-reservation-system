@@ -1,0 +1,373 @@
+:root {
+    --navy-blue: #102F5A;
+    --blue: #1E4D85;
+    --gold: #E5B323;
+    --dark-gold: #C99A12;
+    --light-gold: #FFF5D6;
+
+    --white: #FFFFFF;
+    --background: #F4F6FA;
+    --text: #263445;
+    --gray: #64748B;
+    --border: #DCE3EC;
+
+    --error: #DC2626;
+    --error-bg: #FEE2E2;
+
+    --success: #15803D;
+    --success-bg: #DCFCE7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.site-header {
+    background: linear-gradient(
+        135deg,
+        var(--navy-blue),
+        var(--blue)
+    );
+
+    color: var(--white);
+    padding: 40px 20px;
+}
+
+.header-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.brand-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.logo-container {
+    background-color: var(--white);
+    border: 3px solid var(--gold);
+    border-radius: 12px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nu-logo {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.brand-text {
+    text-align: left;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 5px;
+}
+
+.site-header h1 {
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.header-description {
+    color: #E2E8F0;
+    font-size: 14px;
+}
+
+.gold-divider {
+    width: 100%;
+    height: 3px;
+    background-color: var(--gold);
+    margin: 28px 0 18px;
+}
+
+.header-instruction {
+    text-align: center;
+    color: #E2E8F0;
+    font-size: 14px;
+}
+
+
+.page-container {
+    width: 90%;
+    max-width: 850px;
+    margin: 45px auto;
+}
+
+.reservation-card {
+    background-color: var(--white);
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    border-top: 5px solid var(--gold);
+
+    box-shadow: 0 5px 20px rgba(16, 47, 90, 0.07);
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    color: var(--navy-blue);
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.section-heading p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: var(--navy-blue);
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid var(--border);
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-family: inherit;
+
+    background-color: var(--white);
+    color: var(--text);
+
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--gold);
+
+    box-shadow: 0 0 0 3px
+        rgba(229, 179, 35, 0.20);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+
+    border: none;
+    border-radius: 7px;
+
+    background-color: var(--gold);
+    color: var(--navy-blue);
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: var(--dark-gold);
+    color: var(--white);
+}
+
+.submit-btn:active {
+    transform: scale(0.99);
+}
+
+.submit-btn:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 3px;
+}
+
+.message {
+    display: none;
+    padding: 15px;
+    margin-top: 20px;
+
+    border-radius: 7px;
+    font-size: 14px;
+    white-space: pre-line;
+}
+
+.message.error {
+    display: block;
+    color: var(--error);
+    background-color: var(--error-bg);
+    border: 1px solid #FCA5A5;
+}
+
+.message.success {
+    display: block;
+    color: var(--success);
+    background-color: var(--success-bg);
+    border: 1px solid #86EFAC;
+}
+
+/* =========================
+   PROFESSIONAL FOOTER
+========================= */
+
+.site-footer {
+    background-color: var(--navy-blue);
+    color: var(--white);
+    padding: 35px 8% 20px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 15px;
+}
+
+.footer-brand h3 {
+    color: var(--gold);
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.footer-brand p {
+    color: #CBD5E1;
+    font-size: 13px;
+}
+
+.footer-description {
+    max-width: 380px;
+    color: #CBD5E1;
+    font-size: 13px;
+    margin: auto;
+}
+
+.footer-divider {
+    max-width: 1100px;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.2);
+    margin: 25px auto 18px;
+}
+
+.footer-bottom {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #CBD5E1;
+    font-size: 12px;
+}
+
+.footer-note {
+    color: var(--gold) !important;
+    margin-top: 5px;
+}
+@media screen and (max-width: 600px) {
+
+    .site-header {
+        padding: 30px 18px;
+    }
+
+    .brand-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .brand-text {
+        text-align: center;
+    }
+
+    .site-header h1 {
+        font-size: 25px;
+    }
+
+    .nu-logo {
+        width: 75px;
+        height: 75px;
+    }
+
+    .header-instruction {
+        font-size: 13px;
+    }
+
+    .page-container {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .reservation-card {
+        padding: 22px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .footer-description {
+        max-width: 100%;
+    }
+
+}
